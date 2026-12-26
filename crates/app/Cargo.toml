@@ -1,0 +1,30 @@
+[package]
+name = "infradeck"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "infradeck"
+path = "src/main.rs"
+
+[dependencies]
+infradeck-core.workspace = true
+infradeck-ui.workspace = true
+infradeck-ai.workspace = true
+infradeck-terminal.workspace = true
+infradeck-provider-postgres.workspace = true
+infradeck-provider-mssql.workspace = true
+infradeck-provider-kubernetes.workspace = true
+infradeck-provider-redis.workspace = true
+infradeck-provider-rabbitmq.workspace = true
+infradeck-provider-minio.workspace = true
+infradeck-provider-jenkins.workspace = true
+infradeck-provider-mongodb.workspace = true
+gpui-kit.workspace = true
+async-trait.workspace = true
+tokio = { workspace = true, features = ["rt", "time", "sync", "macros"] }
+uuid.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

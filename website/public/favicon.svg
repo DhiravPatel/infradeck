@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Infradeck">
+  <polygon points="4,43.5 32,55 32,60.5 4,49" fill="#D97706"/>
+  <polygon points="60,43.5 32,55 32,60.5 60,49" fill="#B45309"/>
+  <polygon points="32,32 60,43.5 32,55 4,43.5" fill="#F59E0B"/>
+  <polygon points="4,29.5 32,41 32,46.5 4,35" fill="#0284C7"/>
+  <polygon points="60,29.5 32,41 32,46.5 60,35" fill="#0369A1"/>
+  <polygon points="32,18 60,29.5 32,41 4,29.5" fill="#0EA5E9"/>
+  <polygon points="4,15.5 32,27 32,32.5 4,21" fill="#38BDF8"/>
+  <polygon points="60,15.5 32,27 32,32.5 60,21" fill="#0EA5E9"/>
+  <polygon points="32,4 60,15.5 32,27 4,15.5" fill="#7DD3FC"/>
+</svg>
